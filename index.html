@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' https://images.unsplash.com; connect-src https://script.google.com https://script.googleusercontent.com; manifest-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Spike">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="style.css">
+<title>Pages spike</title>
+</head>
+<body>
+<h1>Pages spike <span id="build"></span></h1>
+<p id="where"></p>
+<label for="url">Test address</label>
+<input id="url" autocomplete="off" autocapitalize="off" spellcheck="false">
+<button id="run">1. Run the call test</button>
+<button id="store">2. Store a value</button>
+<p id="stored"></p>
+<button id="copy">3. Copy results</button>
+<pre id="log"></pre>
+<h2>Photo</h2>
+<p>Tap a button to see it full screen. Tap the photo to close.</p>
+<button data-photo="stored">As stored today</button>
+<button data-photo="full">Resized, full screen</button>
+<button data-photo="top">Resized, top part</button>
+<p>Photo by <a href="https://unsplash.com/@bkaraivanov?utm_source=pages_spike&amp;utm_medium=referral">Bozhin Karaivanov</a> on <a href="https://unsplash.com/?utm_source=pages_spike&amp;utm_medium=referral">Unsplash</a></p>
+<div id="viewer" hidden><img id="photo" alt="A pasta dish"></div>
+<script src="app.js"></script>
+</body>
+</html>
